@@ -142,16 +142,15 @@ A curated list of the best open-source application extension & customization sof
 
 ## SaaS / Hosted Platforms
 
+### Sector Overview & Market Dynamics
 
+The global low-code application development and customization platform market is estimated at **$28 billion to $37.8 billion in 2025**, projected to reach **$31.6 billion to $48.9 billion in 2026** (growing at a ~15%–28% CAGR). The sector is **moderately concentrated at the enterprise top-tier**—where a handful of major cloud and enterprise software leaders (such as Microsoft, Salesforce, Oracle, ServiceNow, OutSystems, and Mendix) command over 60% of total market revenue—while remaining **highly fragmented** at the long tail across specialized internal tool builders, SMB platforms, and open-source alternatives.
 
-* [Oracle Application Express (APEX) & Visual Builder](https://oracle.com) - Enterprise low-code development and application customization platform built into Oracle Database and Oracle Cloud for extending Oracle Fusion/ERP apps.
-
-* [Retool](https://retool.com) - Industry-leading cloud platform for building custom internal tools, database GUIs, workflows, and mobile apps using drag-and-drop components and JavaScript/SQL.
-
-* [OutSystems](https://outsystems.com) - Enterprise high-performance low-code platform for building, integrating, and extending mission-critical web and mobile applications at scale.
-
-* [Mendix (Siemens)](https://mendix.com) - Enterprise low-code application development platform uniting visual modeling, cloud deployment, and legacy system extensions for business and IT teams.
-
-* [Salesforce Platform (Lightning App Builder & Apex)](https://salesforce.com) - Enterprise PaaS enabling organizations to customize Salesforce CRM and build custom cloud apps using low-code Flow Builder, Lightning components, and Apex.
-
-* [ServiceNow App Engine](https://servicenow.com) - Low-code enterprise application development platform for building custom workflow apps and extending ServiceNow ITSM/HR capabilities.
+| Product | Description | Pricing (Starting Tier) | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| [Mendix (Siemens)](https://mendix.com) | Enterprise low-code application development platform uniting visual modeling, cloud deployment, and legacy system extensions for business and IT teams. | Standard Plan starts around **$1,090 / €900+ per month** (plus per-user licensing). | **Free Forever:** 1 deployment environment on Mendix Cloud, unlimited users on paper, but apps auto-sleep after ~2 hours of inactivity, limited storage, no scaling or SLA. | **~€78.9B** (~$85B+) annual revenue (Siemens AG parent; €130B–€150B+ market cap) |
+| [Oracle Application Express (APEX) & Visual Builder](https://oracle.com) | Enterprise low-code development and application customization platform built into Oracle Database and Oracle Cloud for extending Oracle Fusion/ERP apps. | APEX is included free with Oracle Database; paid OCI Autonomous Database ECPUs & Visual Builder Runtime are billed hourly per **OCPU** via OCI Universal Credits. | **Always Free:** Up to 2 Autonomous Database instances (~20 GB storage each, max 30 sessions, ~3–6 concurrent users) + free Visual Builder Studio; **30-day Free Trial** with $300 OCI credits for runtime hosting. | **$67.36B** annual revenue (FY 2026) |
+| [Salesforce Platform (Lightning App Builder & Apex)](https://salesforce.com) | Enterprise PaaS enabling organizations to customize Salesforce CRM and build custom cloud apps using low-code Flow Builder, Lightning components, and Apex. | Platform Starter / Pro Suites start at **$25 to $100+ per user/month**. | **Free Forever Developer Edition** (non-production) & **30-day Free Trial** for Platform/CRM Starter and Enterprise editions. | **$41.53B** annual revenue (FY 2026) |
+| [ServiceNow App Engine](https://servicenow.com) | Low-code enterprise application development platform for building custom workflow apps and extending ServiceNow ITSM/HR capabilities. | App Engine Standard starts around **$75–$120 per creator/month** (add-on to Now Platform). | **Free Forever Personal Developer Instance (PDI)** for non-commercial learning/testing (reclaimed if inactive); time-bound enterprise PoC trials via sales. | **~$13.28B** annual revenue (FY 2025) |
+| [OutSystems](https://outsystems.com) | Enterprise high-performance low-code platform for building, integrating, and extending mission-critical web and mobile applications at scale. | Entry-level ODC production packages start around **$36,300+ per year**. | **Free Forever Personal Edition:** Up to 100 internal users, 1 shared environment (no dev/test/prod separation), 2 GB database cap, no uptime SLA. | **~$500M+** ARR ($9.5B peak valuation) |
+| [Retool](https://retool.com) | Industry-leading cloud platform for building custom internal tools, database GUIs, workflows, and mobile apps using drag-and-drop components and JavaScript/SQL. | Team Plan starts at **$10/builder/month** and **$5/internal user/month**. | **Free Forever:** Up to 5 users, unlimited web/mobile apps, 500 workflow runs/month, 250 AI credits/month, 20 agent hours, 5 GB DB & 5 GB file storage (no staging/prod or audit logs). | **~$120M+** ARR ($3.2B valuation) |
